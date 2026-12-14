@@ -1,5 +1,5 @@
 {
-  "enforced": false,
+  "enforced": true,
   "gates": {
     "logo": true,
     "worksheet": true,
