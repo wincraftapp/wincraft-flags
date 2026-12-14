@@ -1,0 +1,9 @@
+{
+  "enforced": false,
+  "gates": {
+    "logo": true,
+    "worksheet": true,
+    "hardwareSpecs": true,
+    "madeWith": true
+  }
+}
